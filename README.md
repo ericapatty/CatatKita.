@@ -82,7 +82,6 @@ npm run preview
 ```text
 CatatKita/
 ├── public/
-│   ├── _redirects
 │   └── vite.svg
 ├── src/
 │   ├── components/
